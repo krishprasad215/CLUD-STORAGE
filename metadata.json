@@ -1,0 +1,6 @@
+{
+  "name": "Aegis Cloud Vault",
+  "description": "Private AI-organized cloud vault with built-in client-side compression, Secret PIN lock, and isolated Google Drive appDataFolder storage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
